@@ -1,0 +1,14 @@
+image_id,file_path,reason
+593,data/raw/masks/593.jpg,Missing corresponding RGB image
+595,data/raw/masks/595.jpg,Missing corresponding RGB image
+596,data/raw/masks/596.jpg,Missing corresponding RGB image
+600,data/raw/masks/600.jpg,Missing corresponding RGB image
+602,data/raw/masks/602.jpg,Missing corresponding RGB image
+603,data/raw/masks/603.jpg,Missing corresponding RGB image
+604,data/raw/masks/604.jpg,Missing corresponding RGB image
+605,data/raw/masks/605.jpg,Missing corresponding RGB image
+606,data/raw/masks/606.jpg,Missing corresponding RGB image
+607,data/raw/masks/607.jpg,Missing corresponding RGB image
+608,data/raw/masks/608.jpg,Missing corresponding RGB image
+609,data/raw/masks/609.jpg,Missing corresponding RGB image
+610,data/raw/masks/610.jpg,Missing corresponding RGB image

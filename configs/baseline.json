@@ -1,0 +1,13 @@
+
+{
+    "project_name": "Concrete Crack Detection",
+    "image_directory": "data/raw/images",
+    "mask_directory": "data/raw/masks",
+    "development_ratio": 0.7,
+    "random_seed": 42,
+    "fixed_threshold": 127,
+    "opening_kernel_size": 3,
+    "mask_foreground": "white",
+    "gaussian_noise_std": [5, 15, 30],
+    "salt_pepper_amount": [0.01, 0.03, 0.05]
+}

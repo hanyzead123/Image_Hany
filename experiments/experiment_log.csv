@@ -1,0 +1,3 @@
+run_id,date,author,pipeline,stage,method,parameters,random_seed,processing_time,development_metric
+2139b5a37c,2026-12-09T20:23:34,Hany Ziad Abdelaal,baseline_1,baseline,fixed_threshold,threshold=127,42,2.3685821000144642,0.43959379523200487
+edc1d34379,2026-12-09T20:23:34,Hany Ziad Abdelaal,baseline_2,baseline,otsu_opening,kernel=3,42,4.045464199964044,0.06559138093532929

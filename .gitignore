@@ -1,0 +1,14 @@
+@'
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+*.bak
+data/raw/
+*.zip
+*.tar
+*.gz
+'@ | Set-Content -Encoding utf8 .gitignore

@@ -1104,4 +1104,3 @@ def test_invalid_image_dimensions():
     with pytest.raises(ValueError):
 
         segment(image)
-

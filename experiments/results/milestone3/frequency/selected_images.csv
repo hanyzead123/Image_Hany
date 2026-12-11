@@ -1,0 +1,4 @@
+image_id,image_path,mask_path,split
+025,data/raw/images/025.jpg,data/raw/masks/025.jpg,development
+109,data/raw/images/109.jpg,data/raw/masks/109.jpg,development
+525,data/raw/images/525.JPG,data/raw/masks/525.jpg,development

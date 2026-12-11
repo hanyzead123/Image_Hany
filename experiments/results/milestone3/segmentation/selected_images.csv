@@ -1,0 +1,11 @@
+image_id,image_path,mask_path,split
+109,data/raw/images/109.jpg,data/raw/masks/109.jpg,development
+525,data/raw/images/525.JPG,data/raw/masks/525.jpg,development
+025,data/raw/images/025.jpg,data/raw/masks/025.jpg,development
+087,data/raw/images/087.jpg,data/raw/masks/087.jpg,development
+094,data/raw/images/094.jpg,data/raw/masks/094.jpg,development
+275,data/raw/images/275.jpg,data/raw/masks/275.jpg,development
+566,data/raw/images/566.JPG,data/raw/masks/566.jpg,development
+205,data/raw/images/205.jpg,data/raw/masks/205.jpg,development
+466,data/raw/images/466.JPG,data/raw/masks/466.jpg,development
+120,data/raw/images/120.jpg,data/raw/masks/120.jpg,development

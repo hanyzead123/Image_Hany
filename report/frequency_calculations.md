@@ -1115,6 +1115,3 @@ segmentation and morphological processing.
 
 
 The final test set remains untouched.
-
-
-

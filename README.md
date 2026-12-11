@@ -140,3 +140,28 @@ Experimental results are stored in `experiments/results/`, generated figures in 
 Milestone 3 will implement three classical image-processing pipelines using spatial enhancement, restoration, frequency-domain filtering, segmentation, morphological operations and connected component analysis.
 
 The initial objective is to outperform the fixed-threshold baseline while maintaining reasonable computational cost.
+
+
+
+
+@'
+
+## Milestone 3 - Classical Processing Pipelines
+
+Implemented modules:
+
+- Spatial enhancement
+- Noise restoration
+- Frequency-domain filtering
+- Segmentation and edge detection
+- Morphological processing
+- Connected component analysis
+- Crack measurement
+- Three complete processing pipelines
+- Development-set evaluation
+- Numerical verification
+
+### Run Tests
+
+```bash
+python -m pytest tests -q

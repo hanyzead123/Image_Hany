@@ -333,4 +333,3 @@ All image differences must be calculated using a signed numeric type to prevent 
 
 
 Actual test results and maximum observed differences will be recorded after execution.
-

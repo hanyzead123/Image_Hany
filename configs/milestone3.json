@@ -4,7 +4,6 @@
     "max_image_dimension": 1024,
     "mask_foreground": "white",
     "border_mode": "reflect101",
-
     "enhancement": {
         "gamma": 1.2,
         "contrast_low_percentile": 2,
@@ -12,47 +11,90 @@
         "clahe_clip_limit": 2.0,
         "clahe_grid_size": 8
     },
-
     "restoration": {
         "kernel_size": 3,
         "gaussian_sigma": 1.0,
         "alpha_trim": 2
     },
-
     "frequency": {
         "filter_type": "butterworth",
         "cutoff": 40,
         "order": 2
     },
-
     "segmentation": {
         "fixed_threshold": 127,
         "adaptive_block_size": 31,
         "adaptive_c": 10,
         "edge_percentile": 90
     },
-
     "morphology": {
         "kernel_size": 3,
         "kernel_shape": "ellipse",
         "minimum_component_area": 20,
         "maximum_hole_area": 30
     },
-
     "measurement": {
         "minimum_crack_percentage": 0.1
     },
-
     "experiments": {
-        "gaussian_noise_std": [5, 15, 30],
-        "salt_pepper_amount": [0.01, 0.03, 0.05],
-        "smoothing_kernel_sizes": [3, 5, 7],
-        "frequency_cutoffs": [20, 40, 80],
-        "morphology_kernel_sizes": [3, 5, 7],
+        "gaussian_noise_std": [
+            5,
+            15,
+            30
+        ],
+        "salt_pepper_amount": [
+            0.01,
+            0.03,
+            0.05
+        ],
+        "smoothing_kernel_sizes": [
+            3,
+            5,
+            7
+        ],
+        "frequency_cutoffs": [
+            20,
+            40,
+            80
+        ],
+        "morphology_kernel_sizes": [
+            3,
+            5,
+            7
+        ],
         "morphology_kernel_shapes": [
             "rectangle",
             "ellipse",
             "cross"
         ]
+    },
+    "pipelines": {
+        "pipeline_a": {
+            "kernel_size": 3,
+            "sigma": 1.0,
+            "threshold": 127
+        },
+        "pipeline_b": {
+            "median_size": 3,
+            "contrast_low": 2,
+            "contrast_high": 98,
+            "block_size": 31,
+            "c": 20
+        },
+        "pipeline_c": {
+            "median_size": 3,
+            "frequency_type": "gaussian",
+            "frequency_cutoff": 80,
+            "frequency_order": 2,
+            "threshold": 127,
+            "edge_low": 50,
+            "edge_high": 150,
+            "edge_closing_size": 7,
+            "edge_support_threshold": 145,
+            "kernel_size": 3,
+            "kernel_shape": "ellipse",
+            "minimum_area": 20,
+            "maximum_hole_area": 30
+        }
     }
 }

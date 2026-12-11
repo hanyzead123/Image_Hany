@@ -1,0 +1,58 @@
+{
+    "project_name": "Concrete Crack Detection",
+    "random_seed": 42,
+    "max_image_dimension": 1024,
+    "mask_foreground": "white",
+    "border_mode": "reflect101",
+
+    "enhancement": {
+        "gamma": 1.2,
+        "contrast_low_percentile": 2,
+        "contrast_high_percentile": 98,
+        "clahe_clip_limit": 2.0,
+        "clahe_grid_size": 8
+    },
+
+    "restoration": {
+        "kernel_size": 3,
+        "gaussian_sigma": 1.0,
+        "alpha_trim": 2
+    },
+
+    "frequency": {
+        "filter_type": "butterworth",
+        "cutoff": 40,
+        "order": 2
+    },
+
+    "segmentation": {
+        "fixed_threshold": 127,
+        "adaptive_block_size": 31,
+        "adaptive_c": 10,
+        "edge_percentile": 90
+    },
+
+    "morphology": {
+        "kernel_size": 3,
+        "kernel_shape": "ellipse",
+        "minimum_component_area": 20,
+        "maximum_hole_area": 30
+    },
+
+    "measurement": {
+        "minimum_crack_percentage": 0.1
+    },
+
+    "experiments": {
+        "gaussian_noise_std": [5, 15, 30],
+        "salt_pepper_amount": [0.01, 0.03, 0.05],
+        "smoothing_kernel_sizes": [3, 5, 7],
+        "frequency_cutoffs": [20, 40, 80],
+        "morphology_kernel_sizes": [3, 5, 7],
+        "morphology_kernel_shapes": [
+            "rectangle",
+            "ellipse",
+            "cross"
+        ]
+    }
+}
